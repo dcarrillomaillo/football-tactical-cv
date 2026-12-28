@@ -1,0 +1,7 @@
+numpy>=2.0.0
+opencv-python>=4.10.0
+scipy>=1.14.0
+scikit-learn>=1.5.0
+matplotlib>=3.9.0
+# Optional (required only for --mode interactive YOLO inference):
+# ultralytics>=8.3.0

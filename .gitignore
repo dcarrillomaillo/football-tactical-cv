@@ -1,0 +1,49 @@
+# Python & bytecode
+__pycache__/
+*.py[codz]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing & linters
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Secrets & local config
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+
+# Model weights, videos & large generated artifacts
+*.pt
+*.pth
+*.onnx
+*.weights
+*.mp4
+*.avi
+*.mov
+*.pkl
+*.joblib
+*.pdf
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+tempCodeRunnerFile.py
