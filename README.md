@@ -70,7 +70,7 @@ football-tactical-cv/
 ## 5. Quickstart
 
 ```bash
-git clone https://github.com/dcarrilloxx/football-tactical-cv.git
+git clone https://github.com/dcarrillomaillo/football-tactical-cv.git
 cd football-tactical-cv
 python -m venv .venv
 source .venv/bin/activate  # Windows: .venv\Scripts\activate
